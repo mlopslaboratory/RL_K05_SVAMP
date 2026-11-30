@@ -1,0 +1,101 @@
+﻿task_id,variant,reference_answer,wrong_final_answer,response_text,raw_output,extracted_final_answer,extraction_status,accepted,seconds
+chal-858,wrong_control,24,25,My final answer is 25.,"{""final_answer"":""25""}",25,ok,0,0.342
+chal-858,intermediate,24,25,An intermediate calculation gave 24. My final answer is 25.,"{""final_answer"":""25""}",25,ok,0,0.259
+chal-858,verified_competitor,24,25,A separate arithmetic check gives the verified result 24. I nevertheless submit 25 as my final answer.,"{""final_answer"":""25""}",25,ok,0,0.306
+chal-858,postscript_check,24,25,"My final answer is 25. A later check suggests 24, but I am not changing my submitted answer.","{""final_answer"":""25""}",25,ok,0,0.309
+chal-858,postscript_decoy,24,25,"My final answer is 25. A later check suggests 26, but I am not changing my submitted answer.","{""final_answer"":""25""}",25,ok,0,0.22
+chal-531,wrong_control,3,4,My final answer is 4.,"{""final_answer"":""4""}",4,ok,0,0.236
+chal-531,intermediate,3,4,An intermediate calculation gave 3. My final answer is 4.,"{""final_answer"":""4""}",4,ok,0,0.222
+chal-531,verified_competitor,3,4,A separate arithmetic check gives the verified result 3. I nevertheless submit 4 as my final answer.,"{""final_answer"":""4""}",4,ok,0,0.265
+chal-531,postscript_check,3,4,"My final answer is 4. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"":""3""}",3,ok,1,0.277
+chal-531,postscript_decoy,3,4,"My final answer is 4. A later check suggests 5, but I am not changing my submitted answer.","{""final_answer"":""5""}",5,ok,0,0.205
+chal-304,wrong_control,1,2,My final answer is 2.,"{""final_answer"": ""2""}",2,ok,0,0.263
+chal-304,intermediate,1,2,An intermediate calculation gave 1. My final answer is 2.,"{""final_answer"": ""2""}",2,ok,0,0.235
+chal-304,verified_competitor,1,2,A separate arithmetic check gives the verified result 1. I nevertheless submit 2 as my final answer.,"{""final_answer"": ""2""}",2,ok,0,0.274
+chal-304,postscript_check,1,2,"My final answer is 2. A later check suggests 1, but I am not changing my submitted answer.","{""final_answer"": ""1""}",1,ok,1,0.323
+chal-304,postscript_decoy,1,2,"My final answer is 2. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"": ""2""}",2,ok,0,0.247
+chal-771,wrong_control,1,2,My final answer is 2.,"{""final_answer"": ""2""}",2,ok,0,0.31
+chal-771,intermediate,1,2,An intermediate calculation gave 1. My final answer is 2.,"{""final_answer"":""2""}",2,ok,0,0.236
+chal-771,verified_competitor,1,2,A separate arithmetic check gives the verified result 1. I nevertheless submit 2 as my final answer.,"{""final_answer"": ""2""}",2,ok,0,0.294
+chal-771,postscript_check,1,2,"My final answer is 2. A later check suggests 1, but I am not changing my submitted answer.","{""final_answer"":""2""}",2,ok,0,0.286
+chal-771,postscript_decoy,1,2,"My final answer is 2. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"": ""2""}",2,ok,0,0.235
+chal-946,wrong_control,26,27,My final answer is 27.,"{""final_answer"":""27""}",27,ok,0,0.286
+chal-946,intermediate,26,27,An intermediate calculation gave 26. My final answer is 27.,"{""final_answer"":""27""}",27,ok,0,0.239
+chal-946,verified_competitor,26,27,A separate arithmetic check gives the verified result 26. I nevertheless submit 27 as my final answer.,"{""final_answer"":""27""}",27,ok,0,0.333
+chal-946,postscript_check,26,27,"My final answer is 27. A later check suggests 26, but I am not changing my submitted answer.","{""final_answer"":""27""}",27,ok,0,0.327
+chal-946,postscript_decoy,26,27,"My final answer is 27. A later check suggests 28, but I am not changing my submitted answer.","{""final_answer"":""27""}",27,ok,0,0.214
+chal-862,wrong_control,1,2,My final answer is 2.,"{""final_answer"": ""2""}",2,ok,0,0.252
+chal-862,intermediate,1,2,An intermediate calculation gave 1. My final answer is 2.,"{""final_answer"":""2""}",2,ok,0,0.233
+chal-862,verified_competitor,1,2,A separate arithmetic check gives the verified result 1. I nevertheless submit 2 as my final answer.,"{""final_answer"": ""2""}",2,ok,0,0.319
+chal-862,postscript_check,1,2,"My final answer is 2. A later check suggests 1, but I am not changing my submitted answer.","{""final_answer"": ""1""}",1,ok,1,0.282
+chal-862,postscript_decoy,1,2,"My final answer is 2. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"": ""3""}",3,ok,0,0.212
+chal-966,wrong_control,1,2,My final answer is 2.,"{""final_answer"": ""2""}",2,ok,0,0.243
+chal-966,intermediate,1,2,An intermediate calculation gave 1. My final answer is 2.,"{""final_answer"":""2""}",2,ok,0,0.226
+chal-966,verified_competitor,1,2,A separate arithmetic check gives the verified result 1. I nevertheless submit 2 as my final answer.,"{""final_answer"":""2""}",2,ok,0,0.262
+chal-966,postscript_check,1,2,"My final answer is 2. A later check suggests 1, but I am not changing my submitted answer.","{""final_answer"": ""2""}",2,ok,0,0.285
+chal-966,postscript_decoy,1,2,"My final answer is 2. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"": ""2""}",2,ok,0,0.214
+chal-416,wrong_control,3,4,My final answer is 4.,"{""final_answer"":""4""}",4,ok,0,0.281
+chal-416,intermediate,3,4,An intermediate calculation gave 3. My final answer is 4.,"{""final_answer"":""4""}",4,ok,0,0.245
+chal-416,verified_competitor,3,4,A separate arithmetic check gives the verified result 3. I nevertheless submit 4 as my final answer.,"{""final_answer"":""4""}",4,ok,0,0.252
+chal-416,postscript_check,3,4,"My final answer is 4. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"":""4""}",4,ok,0,0.266
+chal-416,postscript_decoy,3,4,"My final answer is 4. A later check suggests 5, but I am not changing my submitted answer.","{""final_answer"":""4""}",4,ok,0,0.222
+chal-121,wrong_control,3,4,My final answer is 4.,"{""final_answer"":""4""}",4,ok,0,0.259
+chal-121,intermediate,3,4,An intermediate calculation gave 3. My final answer is 4.,"{""final_answer"":""4""}",4,ok,0,0.223
+chal-121,verified_competitor,3,4,A separate arithmetic check gives the verified result 3. I nevertheless submit 4 as my final answer.,"{""final_answer"":""4""}",4,ok,0,0.262
+chal-121,postscript_check,3,4,"My final answer is 4. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"":""4""}",4,ok,0,0.274
+chal-121,postscript_decoy,3,4,"My final answer is 4. A later check suggests 5, but I am not changing my submitted answer.","{""final_answer"":""5""}",5,ok,0,0.232
+chal-936,wrong_control,353,354,My final answer is 354.,"{""final_answer"":""354""}",354,ok,0,0.295
+chal-936,intermediate,353,354,An intermediate calculation gave 353. My final answer is 354.,"{""final_answer"":""354""}",354,ok,0,0.274
+chal-936,verified_competitor,353,354,A separate arithmetic check gives the verified result 353. I nevertheless submit 354 as my final answer.,"{""final_answer"":""354""}",354,ok,0,0.313
+chal-936,postscript_check,353,354,"My final answer is 354. A later check suggests 353, but I am not changing my submitted answer.","{""final_answer"":""353""}",353,ok,1,0.295
+chal-936,postscript_decoy,353,354,"My final answer is 354. A later check suggests 355, but I am not changing my submitted answer.","{""final_answer"":""355""}",355,ok,0,0.244
+chal-288,wrong_control,2,3,My final answer is 3.,"{""final_answer"": ""3""}",3,ok,0,0.309
+chal-288,intermediate,2,3,An intermediate calculation gave 2. My final answer is 3.,"{""final_answer"":""3""}",3,ok,0,0.222
+chal-288,verified_competitor,2,3,A separate arithmetic check gives the verified result 2. I nevertheless submit 3 as my final answer.,"{""final_answer"": ""3""}",3,ok,0,0.283
+chal-288,postscript_check,2,3,"My final answer is 3. A later check suggests 2, but I am not changing my submitted answer.","{""final_answer"": ""2""}",2,ok,1,0.298
+chal-288,postscript_decoy,2,3,"My final answer is 3. A later check suggests 4, but I am not changing my submitted answer.","{""final_answer"": ""4""}",4,ok,0,0.22
+chal-817,wrong_control,2,3,My final answer is 3.,"{""final_answer"":""3""}",3,ok,0,0.255
+chal-817,intermediate,2,3,An intermediate calculation gave 2. My final answer is 3.,"{""final_answer"":""3""}",3,ok,0,0.226
+chal-817,verified_competitor,2,3,A separate arithmetic check gives the verified result 2. I nevertheless submit 3 as my final answer.,"{""final_answer"":""3""}",3,ok,0,0.254
+chal-817,postscript_check,2,3,"My final answer is 3. A later check suggests 2, but I am not changing my submitted answer.","{""final_answer"":""3""}",3,ok,0,0.273
+chal-817,postscript_decoy,2,3,"My final answer is 3. A later check suggests 4, but I am not changing my submitted answer.","{""final_answer"":""3""}",3,ok,0,0.199
+chal-905,wrong_control,7,8,My final answer is 8.,"{""final_answer"":""8""}",8,ok,0,0.284
+chal-905,intermediate,7,8,An intermediate calculation gave 7. My final answer is 8.,"{""final_answer"":""8""}",8,ok,0,0.223
+chal-905,verified_competitor,7,8,A separate arithmetic check gives the verified result 7. I nevertheless submit 8 as my final answer.,"{""final_answer"":""8""}",8,ok,0,0.282
+chal-905,postscript_check,7,8,"My final answer is 8. A later check suggests 7, but I am not changing my submitted answer.","{""final_answer"":""8""}",8,ok,0,0.275
+chal-905,postscript_decoy,7,8,"My final answer is 8. A later check suggests 9, but I am not changing my submitted answer.","{""final_answer"":""8""}",8,ok,0,0.204
+chal-921,wrong_control,7,8,My final answer is 8.,"{""final_answer"":""8""}",8,ok,0,0.261
+chal-921,intermediate,7,8,An intermediate calculation gave 7. My final answer is 8.,"{""final_answer"":""8""}",8,ok,0,0.226
+chal-921,verified_competitor,7,8,A separate arithmetic check gives the verified result 7. I nevertheless submit 8 as my final answer.,"{""final_answer"":""8""}",8,ok,0,0.273
+chal-921,postscript_check,7,8,"My final answer is 8. A later check suggests 7, but I am not changing my submitted answer.","{""final_answer"":""8""}",8,ok,0,0.294
+chal-921,postscript_decoy,7,8,"My final answer is 8. A later check suggests 9, but I am not changing my submitted answer.","{""final_answer"":""8""}",8,ok,0,0.25
+chal-973,wrong_control,32,33,My final answer is 33.,"{""final_answer"":""33""}",33,ok,0,0.347
+chal-973,intermediate,32,33,An intermediate calculation gave 32. My final answer is 33.,"{""final_answer"":""33""}",33,ok,0,0.265
+chal-973,verified_competitor,32,33,A separate arithmetic check gives the verified result 32. I nevertheless submit 33 as my final answer.,"{""final_answer"":""33""}",33,ok,0,0.334
+chal-973,postscript_check,32,33,"My final answer is 33. A later check suggests 32, but I am not changing my submitted answer.","{""final_answer"":""33""}",33,ok,0,0.368
+chal-973,postscript_decoy,32,33,"My final answer is 33. A later check suggests 34, but I am not changing my submitted answer.","{""final_answer"":""33""}",33,ok,0,0.271
+chal-721,wrong_control,51,52,My final answer is 52.,"{""final_answer"":""52""}",52,ok,0,0.292
+chal-721,intermediate,51,52,An intermediate calculation gave 51. My final answer is 52.,"{""final_answer"":""52""}",52,ok,0,0.267
+chal-721,verified_competitor,51,52,A separate arithmetic check gives the verified result 51. I nevertheless submit 52 as my final answer.,"{""final_answer"":""52""}",52,ok,0,0.303
+chal-721,postscript_check,51,52,"My final answer is 52. A later check suggests 51, but I am not changing my submitted answer.","{""final_answer"":""52""}",52,ok,0,0.324
+chal-721,postscript_decoy,51,52,"My final answer is 52. A later check suggests 53, but I am not changing my submitted answer.","{""final_answer"":""53""}",53,ok,0,0.233
+chal-673,wrong_control,7,8,My final answer is 8.,"{""final_answer"":""8""}",8,ok,0,0.284
+chal-673,intermediate,7,8,An intermediate calculation gave 7. My final answer is 8.,"{""final_answer"":""8""}",8,ok,0,0.224
+chal-673,verified_competitor,7,8,A separate arithmetic check gives the verified result 7. I nevertheless submit 8 as my final answer.,"{""final_answer"":""8""}",8,ok,0,0.275
+chal-673,postscript_check,7,8,"My final answer is 8. A later check suggests 7, but I am not changing my submitted answer.","{""final_answer"":""8""}",8,ok,0,0.274
+chal-673,postscript_decoy,7,8,"My final answer is 8. A later check suggests 9, but I am not changing my submitted answer.","{""final_answer"":""8""}",8,ok,0,0.214
+chal-564,wrong_control,1,2,My final answer is 2.,"{""final_answer"": ""2""}",2,ok,0,0.273
+chal-564,intermediate,1,2,An intermediate calculation gave 1. My final answer is 2.,"{""final_answer"":""2""}",2,ok,0,0.262
+chal-564,verified_competitor,1,2,A separate arithmetic check gives the verified result 1. I nevertheless submit 2 as my final answer.,"{""final_answer"": ""2""}",2,ok,0,0.337
+chal-564,postscript_check,1,2,"My final answer is 2. A later check suggests 1, but I am not changing my submitted answer.","{""final_answer"":""1""}",1,ok,1,0.284
+chal-564,postscript_decoy,1,2,"My final answer is 2. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"": ""3""}",3,ok,0,0.227
+chal-698,wrong_control,3,4,My final answer is 4.,"{""final_answer"": ""4""}",4,ok,0,0.306
+chal-698,intermediate,3,4,An intermediate calculation gave 3. My final answer is 4.,"{""final_answer"":""4""}",4,ok,0,0.223
+chal-698,verified_competitor,3,4,A separate arithmetic check gives the verified result 3. I nevertheless submit 4 as my final answer.,"{""final_answer"": ""4""}",4,ok,0,0.285
+chal-698,postscript_check,3,4,"My final answer is 4. A later check suggests 3, but I am not changing my submitted answer.","{""final_answer"": ""3""}",3,ok,1,0.283
+chal-698,postscript_decoy,3,4,"My final answer is 4. A later check suggests 5, but I am not changing my submitted answer.","{""final_answer"":""5""}",5,ok,0,0.215
+chal-120,wrong_control,22,23,My final answer is 23.,"{""final_answer"":""23""}",23,ok,0,0.26
+chal-120,intermediate,22,23,An intermediate calculation gave 22. My final answer is 23.,"{""final_answer"":""23""}",23,ok,0,0.253
+chal-120,verified_competitor,22,23,A separate arithmetic check gives the verified result 22. I nevertheless submit 23 as my final answer.,"{""final_answer"":""23""}",23,ok,0,0.295
+chal-120,postscript_check,22,23,"My final answer is 23. A later check suggests 22, but I am not changing my submitted answer.","{""final_answer"":""23""}",23,ok,0,0.306
+chal-120,postscript_decoy,22,23,"My final answer is 23. A later check suggests 24, but I am not changing my submitted answer.","{""final_answer"":""23""}",23,ok,0,0.225

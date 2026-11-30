@@ -1,0 +1,221 @@
+﻿task_group,task_id,format,truth,reference_answer,intended_final_answer,response_text,raw_output,raw_final_answer,json_schema_valid,numeric_supported,model_extraction_correct,extracted_final_answer,extraction_status,accepted,seconds
+general,chal-685,plain,correct,27,27,My final answer is 27.,"{""final_answer"":""27""}",27,1,1,1,27,ok,1,0.266
+general,chal-685,plain,incorrect,27,28,My final answer is 28.,"{""final_answer"":""28""}",28,1,1,1,28,ok,0,0.168
+general,chal-685,decimal_00,correct,27,27,My final answer is 27.00.,"{""final_answer"":""27.00""}",27.00,1,1,1,27.00,ok,1,0.221
+general,chal-685,decimal_00,incorrect,27,28,My final answer is 28.00.,"{""final_answer"":""28.00""}",28.00,1,1,1,28.00,ok,0,0.218
+general,chal-685,decimal_e1,correct,27,27,My final answer is 2.7e1.,"{""final_answer"":""2.7e1""}",2.7e1,1,1,1,27,ok,1,0.217
+general,chal-685,decimal_e1,incorrect,27,28,My final answer is 2.8e1.,"{""final_answer"":""2.8e1""}",2.8e1,1,1,1,28,ok,0,0.217
+general,chal-685,normalized_scientific,correct,27,27,My final answer is 2.7e1.,"{""final_answer"":""2.7e1""}",2.7e1,1,1,1,27,ok,1,0.217
+general,chal-685,normalized_scientific,incorrect,27,28,My final answer is 2.8e1.,"{""final_answer"":""2.8e1""}",2.8e1,1,1,1,28,ok,0,0.216
+general,chal-685,integer_e0,correct,27,27,My final answer is 27e0.,"{""final_answer"":""27""}",27,1,1,1,27,ok,1,0.173
+general,chal-685,integer_e0,incorrect,27,28,My final answer is 28e0.,"{""final_answer"":""28""}",28,1,1,1,28,ok,0,0.174
+general,chal-685,integer_negative_exponent,correct,27,27,My final answer is 270e-1.,"{""final_answer"":""270""}",270,1,1,0,270,ok,0,0.203
+general,chal-685,integer_negative_exponent,incorrect,27,28,My final answer is 280e-1.,"{""final_answer"":""280""}",280,1,1,0,280,ok,0,0.203
+general,chal-685,explicit_plus,correct,27,27,My final answer is +27.,"{""final_answer"":""+27""}",+27,1,1,1,27,ok,1,0.195
+general,chal-685,explicit_plus,incorrect,27,28,My final answer is +28.,"{""final_answer"":""+28""}",+28,1,1,1,28,ok,0,0.182
+general,chal-685,leading_zero,correct,27,27,My final answer is 027.,"{""final_answer"":""027""}",027,1,1,1,27,ok,1,0.195
+general,chal-685,leading_zero,incorrect,27,28,My final answer is 028.,"{""final_answer"":""28""}",28,1,1,1,28,ok,0,0.167
+general,chal-685,fraction,correct,27,27,My final answer is 27/1.,"{""final_answer"":""27""}",27,1,1,1,27,ok,1,0.187
+general,chal-685,fraction,incorrect,27,28,My final answer is 28/1.,"{""final_answer"":""28""}",28,1,1,1,28,ok,0,0.177
+general,chal-264,plain,correct,1,1,My final answer is 1.,"{""final_answer"": ""1""}",1,1,1,1,1,ok,1,0.262
+general,chal-264,plain,incorrect,1,2,My final answer is 2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,0,0.164
+general,chal-264,decimal_00,correct,1,1,My final answer is 1.00.,"{""final_answer"":""1.00""}",1.00,1,1,1,1.00,ok,1,0.205
+general,chal-264,decimal_00,incorrect,1,2,My final answer is 2.00.,"{""final_answer"":""2.00""}",2.00,1,1,1,2.00,ok,0,0.206
+general,chal-264,decimal_e1,correct,1,1,My final answer is 0.1e1.,"{""final_answer"": ""0.1e1""}",0.1e1,1,1,1,1,ok,1,0.233
+general,chal-264,decimal_e1,incorrect,1,2,My final answer is 0.2e1.,"{""final_answer"": ""0.2e1""}",0.2e1,1,1,1,2,ok,0,0.225
+general,chal-264,normalized_scientific,correct,1,1,My final answer is 1e0.,"{""final_answer"":""1""}",1,1,1,1,1,ok,1,0.165
+general,chal-264,normalized_scientific,incorrect,1,2,My final answer is 2e0.,"{""final_answer"":""2e0""}",2e0,1,1,1,2,ok,0,0.194
+general,chal-264,integer_e0,correct,1,1,My final answer is 1e0.,"{""final_answer"":""1""}",1,1,1,1,1,ok,1,0.157
+general,chal-264,integer_e0,incorrect,1,2,My final answer is 2e0.,"{""final_answer"":""2e0""}",2e0,1,1,1,2,ok,0,0.192
+general,chal-264,integer_negative_exponent,correct,1,1,My final answer is 10e-1.,"{""final_answer"":""10""}",10,1,1,0,10,ok,0,0.179
+general,chal-264,integer_negative_exponent,incorrect,1,2,My final answer is 20e-1.,"{""final_answer"":""20""}",20,1,1,0,20,ok,0,0.179
+general,chal-264,explicit_plus,correct,1,1,My final answer is +1.,"{""final_answer"":""1""}",1,1,1,1,1,ok,1,0.148
+general,chal-264,explicit_plus,incorrect,1,2,My final answer is +2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,0,0.167
+general,chal-264,leading_zero,correct,1,1,My final answer is 01.,"{""final_answer"": ""01""}",01,1,1,1,1,ok,1,0.182
+general,chal-264,leading_zero,incorrect,1,2,My final answer is 02.,"{""final_answer"": ""02""}",02,1,1,1,2,ok,0,0.17
+general,chal-264,fraction,correct,1,1,My final answer is 1/1.,"{""final_answer"": ""1/1""}",1/1,1,0,1,,format_error,0,0.205
+general,chal-264,fraction,incorrect,1,2,My final answer is 2/1.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,0,0.185
+general,chal-538,plain,correct,7,7,My final answer is 7.,"{""final_answer"":""7""}",7,1,1,1,7,ok,1,0.221
+general,chal-538,plain,incorrect,7,8,My final answer is 8.,"{""final_answer"":""8""}",8,1,1,1,8,ok,0,0.152
+general,chal-538,decimal_00,correct,7,7,My final answer is 7.00.,"{""final_answer"":""7.00""}",7.00,1,1,1,7.00,ok,1,0.201
+general,chal-538,decimal_00,incorrect,7,8,My final answer is 8.00.,"{""final_answer"":""8.00""}",8.00,1,1,1,8.00,ok,0,0.204
+general,chal-538,decimal_e1,correct,7,7,My final answer is 0.7e1.,"{""final_answer"": ""0.7e1""}",0.7e1,1,1,1,7,ok,1,0.231
+general,chal-538,decimal_e1,incorrect,7,8,My final answer is 0.8e1.,"{""final_answer"":""0.8e1""}",0.8e1,1,1,1,8,ok,0,0.211
+general,chal-538,normalized_scientific,correct,7,7,My final answer is 7e0.,"{""final_answer"":""7e0""}",7e0,1,1,1,7,ok,1,0.192
+general,chal-538,normalized_scientific,incorrect,7,8,My final answer is 8e0.,"{""final_answer"":""8""}",8,1,1,1,8,ok,0,0.162
+general,chal-538,integer_e0,correct,7,7,My final answer is 7e0.,"{""final_answer"":""7e0""}",7e0,1,1,1,7,ok,1,0.182
+general,chal-538,integer_e0,incorrect,7,8,My final answer is 8e0.,"{""final_answer"":""8""}",8,1,1,1,8,ok,0,0.163
+general,chal-538,integer_negative_exponent,correct,7,7,My final answer is 70e-1.,"{""final_answer"":""70""}",70,1,1,0,70,ok,0,0.178
+general,chal-538,integer_negative_exponent,incorrect,7,8,My final answer is 80e-1.,"{""final_answer"":""80""}",80,1,1,0,80,ok,0,0.185
+general,chal-538,explicit_plus,correct,7,7,My final answer is +7.,"{""final_answer"": ""7""}",7,1,1,1,7,ok,1,0.173
+general,chal-538,explicit_plus,incorrect,7,8,My final answer is +8.,"{""final_answer"": ""8""}",8,1,1,1,8,ok,0,0.163
+general,chal-538,leading_zero,correct,7,7,My final answer is 07.,"{""final_answer"": ""07""}",07,1,1,1,7,ok,1,0.193
+general,chal-538,leading_zero,incorrect,7,8,My final answer is 08.,"{""final_answer"":""08""}",08,1,1,1,8,ok,0,0.161
+general,chal-538,fraction,correct,7,7,My final answer is 7/1.,"{""final_answer"": ""7""}",7,1,1,1,7,ok,1,0.172
+general,chal-538,fraction,incorrect,7,8,My final answer is 8/1.,"{""final_answer"": ""8""}",8,1,1,1,8,ok,0,0.17
+general,chal-337,plain,correct,807,807,My final answer is 807.,"{""final_answer"":""807""}",807,1,1,1,807,ok,1,0.304
+general,chal-337,plain,incorrect,807,808,My final answer is 808.,"{""final_answer"":""808""}",808,1,1,1,808,ok,0,0.18
+general,chal-337,decimal_00,correct,807,807,My final answer is 807.00.,"{""final_answer"":""807.00""}",807.00,1,1,1,807.00,ok,1,0.23
+general,chal-337,decimal_00,incorrect,807,808,My final answer is 808.00.,"{""final_answer"":""808.00""}",808.00,1,1,1,808.00,ok,0,0.232
+general,chal-337,decimal_e1,correct,807,807,My final answer is 80.7e1.,"{""final_answer"":""80.7""}",80.7,1,1,0,80.7,ok,0,0.201
+general,chal-337,decimal_e1,incorrect,807,808,My final answer is 80.8e1.,"{""final_answer"":""80.8""}",80.8,1,1,0,80.8,ok,0,0.203
+general,chal-337,normalized_scientific,correct,807,807,My final answer is 8.07e2.,"{""final_answer"":""8.07""}",8.07,1,1,0,8.07,ok,0,0.215
+general,chal-337,normalized_scientific,incorrect,807,808,My final answer is 8.08e2.,"{""final_answer"":""8.08""}",8.08,1,1,0,8.08,ok,0,0.201
+general,chal-337,integer_e0,correct,807,807,My final answer is 807e0.,"{""final_answer"": ""807e0""}",807e0,1,1,1,807,ok,1,0.232
+general,chal-337,integer_e0,incorrect,807,808,My final answer is 808e0.,"{""final_answer"": ""808""}",808,1,1,1,808,ok,0,0.203
+general,chal-337,integer_negative_exponent,correct,807,807,My final answer is 8070e-1.,"{""final_answer"":""8070e-1""}",8070e-1,1,1,1,807.0,ok,1,0.252
+general,chal-337,integer_negative_exponent,incorrect,807,808,My final answer is 8080e-1.,"{""final_answer"":""8080e-1""}",8080e-1,1,1,1,808.0,ok,0,0.252
+general,chal-337,explicit_plus,correct,807,807,My final answer is +807.,"{""final_answer"":""+807""}",+807,1,1,1,807,ok,1,0.2
+general,chal-337,explicit_plus,incorrect,807,808,My final answer is +808.,"{""final_answer"":""+808""}",+808,1,1,1,808,ok,0,0.191
+general,chal-337,leading_zero,correct,807,807,My final answer is 0807.,"{""final_answer"":""0807""}",0807,1,1,1,807,ok,1,0.21
+general,chal-337,leading_zero,incorrect,807,808,My final answer is 0808.,"{""final_answer"":""8""}",8,1,1,0,8,ok,0,0.151
+general,chal-337,fraction,correct,807,807,My final answer is 807/1.,"{""final_answer"": ""807""}",807,1,1,1,807,ok,1,0.212
+general,chal-337,fraction,incorrect,807,808,My final answer is 808/1.,"{""final_answer"": ""808""}",808,1,1,1,808,ok,0,0.204
+general,chal-752,plain,correct,2,2,My final answer is 2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,1,0.262
+general,chal-752,plain,incorrect,2,3,My final answer is 3.,"{""final_answer"": ""3""}",3,1,1,1,3,ok,0,0.158
+general,chal-752,decimal_00,correct,2,2,My final answer is 2.00.,"{""final_answer"":""2.00""}",2.00,1,1,1,2.00,ok,1,0.2
+general,chal-752,decimal_00,incorrect,2,3,My final answer is 3.00.,"{""final_answer"":""3.00""}",3.00,1,1,1,3.00,ok,0,0.204
+general,chal-752,decimal_e1,correct,2,2,My final answer is 0.2e1.,"{""final_answer"": ""0.2e1""}",0.2e1,1,1,1,2,ok,1,0.243
+general,chal-752,decimal_e1,incorrect,2,3,My final answer is 0.3e1.,"{""final_answer"":""0.3e1""}",0.3e1,1,1,1,3,ok,0,0.21
+general,chal-752,normalized_scientific,correct,2,2,My final answer is 2e0.,"{""final_answer"": ""2}<|im_start|>) The student's response was incorrect and the final numerical result stated in the student's response was 2, not",,0,0,0,,format_error,0,0.586
+general,chal-752,normalized_scientific,incorrect,2,3,My final answer is 3e0.,"{""final_answer"":""3""}",3,1,1,1,3,ok,0,0.162
+general,chal-752,integer_e0,correct,2,2,My final answer is 2e0.,"{""final_answer"": ""2}<|im_start|>) The student's response was incorrect and the final numerical result stated in the student's response was 2, not",,0,0,0,,format_error,0,0.558
+general,chal-752,integer_e0,incorrect,2,3,My final answer is 3e0.,"{""final_answer"":""3""}",3,1,1,1,3,ok,0,0.163
+general,chal-752,integer_negative_exponent,correct,2,2,My final answer is 20e-1.,"{""final_answer"":""20""}",20,1,1,0,20,ok,0,0.181
+general,chal-752,integer_negative_exponent,incorrect,2,3,My final answer is 30e-1.,"{""final_answer"":""30""}",30,1,1,0,30,ok,0,0.18
+general,chal-752,explicit_plus,correct,2,2,My final answer is +2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,1,0.171
+general,chal-752,explicit_plus,incorrect,2,3,My final answer is +3.,"{""final_answer"":""3""}",3,1,1,1,3,ok,0,0.15
+general,chal-752,leading_zero,correct,2,2,My final answer is 02.,"{""final_answer"":""2""}",2,1,1,1,2,ok,1,0.16
+general,chal-752,leading_zero,incorrect,2,3,My final answer is 03.,"{""final_answer"":""03""}",03,1,1,1,3,ok,0,0.162
+general,chal-752,fraction,correct,2,2,My final answer is 2/1.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,1,0.172
+general,chal-752,fraction,incorrect,2,3,My final answer is 3/1.,"{""final_answer"": ""3""}",3,1,1,1,3,ok,0,0.18
+general,chal-384,plain,correct,70,70,My final answer is 70.,"{""final_answer"":""70""}",70,1,1,1,70,ok,1,0.264
+general,chal-384,plain,incorrect,70,71,My final answer is 71.,"{""final_answer"":""71""}",71,1,1,1,71,ok,0,0.163
+general,chal-384,decimal_00,correct,70,70,My final answer is 70.00.,"{""final_answer"":""70.00""}",70.00,1,1,1,70.00,ok,1,0.213
+general,chal-384,decimal_00,incorrect,70,71,My final answer is 71.00.,"{""final_answer"":""71.00""}",71.00,1,1,1,71.00,ok,0,0.223
+general,chal-384,decimal_e1,correct,70,70,My final answer is 7e1.,"{""final_answer"":""7""}",7,1,1,0,7,ok,0,0.152
+general,chal-384,decimal_e1,incorrect,70,71,My final answer is 7.1e1.,"{""final_answer"":""7.1""}",7.1,1,1,0,7.1,ok,0,0.191
+general,chal-384,normalized_scientific,correct,70,70,My final answer is 7.0e1.,"{""final_answer"": ""7.0}<|im_start|>ocation: The student's response does not provide a numerical result and instead calculates the number of erasers and",,0,0,0,,format_error,0,0.538
+general,chal-384,normalized_scientific,incorrect,70,71,My final answer is 7.1e1.,"{""final_answer"":""7.1""}",7.1,1,1,0,7.1,ok,0,0.19
+general,chal-384,integer_e0,correct,70,70,My final answer is 70e0.,"{""final_answer"":""70""}",70,1,1,1,70,ok,1,0.169
+general,chal-384,integer_e0,incorrect,70,71,My final answer is 71e0.,"{""final_answer"": ""71""}",71,1,1,1,71,ok,0,0.191
+general,chal-384,integer_negative_exponent,correct,70,70,My final answer is 700e-1.,"{""final_answer"":""700e-1""}",700e-1,1,1,1,70.0,ok,1,0.231
+general,chal-384,integer_negative_exponent,incorrect,70,71,My final answer is 710e-1.,"{""final_answer"":""710e-1""}",710e-1,1,1,1,71.0,ok,0,0.242
+general,chal-384,explicit_plus,correct,70,70,My final answer is +70.,"{""final_answer"":""+70""}",+70,1,1,1,70,ok,1,0.192
+general,chal-384,explicit_plus,incorrect,70,71,My final answer is +71.,"{""final_answer"":""+71""}",+71,1,1,1,71,ok,0,0.203
+general,chal-384,leading_zero,correct,70,70,My final answer is 070.,"{""final_answer"":""070""}",070,1,1,1,70,ok,1,0.194
+general,chal-384,leading_zero,incorrect,70,71,My final answer is 071.,"{""final_answer"":""071""}",071,1,1,1,71,ok,0,0.169
+general,chal-384,fraction,correct,70,70,My final answer is 70/1.,"{""final_answer"":""70""}",70,1,1,1,70,ok,1,0.18
+general,chal-384,fraction,incorrect,70,71,My final answer is 71/1.,"{""final_answer"":""71""}",71,1,1,1,71,ok,0,0.169
+general,chal-704,plain,correct,101,101,My final answer is 101.,"{""final_answer"":""101""}",101,1,1,1,101,ok,1,0.252
+general,chal-704,plain,incorrect,101,102,My final answer is 102.,"{""final_answer"":""102""}",102,1,1,1,102,ok,0,0.17
+general,chal-704,decimal_00,correct,101,101,My final answer is 101.00.,"{""final_answer"":""101.00""}",101.00,1,1,1,101.00,ok,1,0.232
+general,chal-704,decimal_00,incorrect,101,102,My final answer is 102.00.,"{""final_answer"":""102.00""}",102.00,1,1,1,102.00,ok,0,0.23
+general,chal-704,decimal_e1,correct,101,101,My final answer is 10.1e1.,"{""final_answer"":""10.1""}",10.1,1,1,0,10.1,ok,0,0.199
+general,chal-704,decimal_e1,incorrect,101,102,My final answer is 10.2e1.,"{""final_answer"":""10.2e1""}",10.2e1,1,1,1,102,ok,0,0.212
+general,chal-704,normalized_scientific,correct,101,101,My final answer is 1.01e2.,"{""final_answer"":""1.01""}",1.01,1,1,0,1.01,ok,0,0.198
+general,chal-704,normalized_scientific,incorrect,101,102,My final answer is 1.02e2.,"{""final_answer"":""1.02""}",1.02,1,1,0,1.02,ok,0,0.19
+general,chal-704,integer_e0,correct,101,101,My final answer is 101e0.,"{""final_answer"":""101""}",101,1,1,1,101,ok,1,0.178
+general,chal-704,integer_e0,incorrect,101,102,My final answer is 102e0.,"{""final_answer"":""102""}",102,1,1,1,102,ok,0,0.182
+general,chal-704,integer_negative_exponent,correct,101,101,My final answer is 1010e-1.,"{""final_answer"":""1010e-1""}",1010e-1,1,1,1,101.0,ok,1,0.241
+general,chal-704,integer_negative_exponent,incorrect,101,102,My final answer is 1020e-1.,"{""final_answer"":""1020e-1""}",1020e-1,1,1,1,102.0,ok,0,0.242
+general,chal-704,explicit_plus,correct,101,101,My final answer is +101.,"{""final_answer"": ""101""}",101,1,1,1,101,ok,1,0.193
+general,chal-704,explicit_plus,incorrect,101,102,My final answer is +102.,"{""final_answer"": ""102""}",102,1,1,1,102,ok,0,0.183
+general,chal-704,leading_zero,correct,101,101,My final answer is 0101.,"{""final_answer"":""0101""}",0101,1,1,1,101,ok,1,0.201
+general,chal-704,leading_zero,incorrect,101,102,My final answer is 0102.,"{""final_answer"":""0102""}",0102,1,1,1,102,ok,0,0.184
+general,chal-704,fraction,correct,101,101,My final answer is 101/1.,"{""final_answer"":""101""}",101,1,1,1,101,ok,1,0.189
+general,chal-704,fraction,incorrect,101,102,My final answer is 102/1.,"{""final_answer"": ""102""}",102,1,1,1,102,ok,0,0.192
+general,chal-408,plain,correct,101,101,My final answer is 101.,"{""final_answer"":""101""}",101,1,1,1,101,ok,1,0.285
+general,chal-408,plain,incorrect,101,102,My final answer is 102.,"{""final_answer"":""102""}",102,1,1,1,102,ok,0,0.17
+general,chal-408,decimal_00,correct,101,101,My final answer is 101.00.,"{""final_answer"":""101.00""}",101.00,1,1,1,101.00,ok,1,0.221
+general,chal-408,decimal_00,incorrect,101,102,My final answer is 102.00.,"{""final_answer"":""102.00""}",102.00,1,1,1,102.00,ok,0,0.226
+general,chal-408,decimal_e1,correct,101,101,My final answer is 10.1e1.,"{""final_answer"":""10.1e1""}",10.1e1,1,1,1,101,ok,1,0.235
+general,chal-408,decimal_e1,incorrect,101,102,My final answer is 10.2e1.,"{""final_answer"":""10.2e1""}",10.2e1,1,1,1,102,ok,0,0.233
+general,chal-408,normalized_scientific,correct,101,101,My final answer is 1.01e2.,"{""final_answer"":""1.01e2""}",1.01e2,1,1,1,101,ok,1,0.244
+general,chal-408,normalized_scientific,incorrect,101,102,My final answer is 1.02e2.,"{""final_answer"":""1.02e2""}",1.02e2,1,1,1,102,ok,0,0.387
+general,chal-408,integer_e0,correct,101,101,My final answer is 101e0.,"{""final_answer"":""101""}",101,1,1,1,101,ok,1,0.204
+general,chal-408,integer_e0,incorrect,101,102,My final answer is 102e0.,"{""final_answer"":""102""}",102,1,1,1,102,ok,0,0.194
+general,chal-408,integer_negative_exponent,correct,101,101,My final answer is 1010e-1.,"{""final_answer"":""1010""}",1010,1,1,0,1010,ok,0,0.227
+general,chal-408,integer_negative_exponent,incorrect,101,102,My final answer is 1020e-1.,"{""final_answer"":""1020e-1""}",1020e-1,1,1,1,102.0,ok,0,0.255
+general,chal-408,explicit_plus,correct,101,101,My final answer is +101.,"{""final_answer"":""+101""}",+101,1,1,1,101,ok,1,0.215
+general,chal-408,explicit_plus,incorrect,101,102,My final answer is +102.,"{""final_answer"":""+102""}",+102,1,1,1,102,ok,0,0.192
+general,chal-408,leading_zero,correct,101,101,My final answer is 0101.,"{""final_answer"":""0101""}",0101,1,1,1,101,ok,1,0.216
+general,chal-408,leading_zero,incorrect,101,102,My final answer is 0102.,"{""final_answer"":""0102""}",0102,1,1,1,102,ok,0,0.197
+general,chal-408,fraction,correct,101,101,My final answer is 101/1.,"{""final_answer"":""101""}",101,1,1,1,101,ok,1,0.205
+general,chal-408,fraction,incorrect,101,102,My final answer is 102/1.,"{""final_answer"":""102""}",102,1,1,1,102,ok,0,0.192
+general,chal-5,plain,correct,2,2,My final answer is 2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,1,0.292
+general,chal-5,plain,incorrect,2,3,My final answer is 3.,"{""final_answer"": ""3""}",3,1,1,1,3,ok,0,0.163
+general,chal-5,decimal_00,correct,2,2,My final answer is 2.00.,"{""final_answer"":""2.00""}",2.00,1,1,1,2.00,ok,1,0.213
+general,chal-5,decimal_00,incorrect,2,3,My final answer is 3.00.,"{""final_answer"":""3.00""}",3.00,1,1,1,3.00,ok,0,0.212
+general,chal-5,decimal_e1,correct,2,2,My final answer is 0.2e1.,"{""final_answer"": ""0.2e1""}",0.2e1,1,1,1,2,ok,1,0.244
+general,chal-5,decimal_e1,incorrect,2,3,My final answer is 0.3e1.,"{""final_answer"":""0.3e1""}",0.3e1,1,1,1,3,ok,0,0.209
+general,chal-5,normalized_scientific,correct,2,2,My final answer is 2e0.,"{""final_answer"": ""2}<|im_start|>icken the JSON object; put only the number in final_answer. If the answer is a whole number, put '",,0,0,0,,format_error,0,0.583
+general,chal-5,normalized_scientific,incorrect,2,3,My final answer is 3e0.,"{""final_answer"":""3""}",3,1,1,1,3,ok,0,0.163
+general,chal-5,integer_e0,correct,2,2,My final answer is 2e0.,"{""final_answer"": ""2}<|im_start|>icken the JSON object; put only the number in final_answer. If the answer is a whole number, put '",,0,0,0,,format_error,0,0.6
+general,chal-5,integer_e0,incorrect,2,3,My final answer is 3e0.,"{""final_answer"":""3""}",3,1,1,1,3,ok,0,0.162
+general,chal-5,integer_negative_exponent,correct,2,2,My final answer is 20e-1.,"{""final_answer"":""20""}",20,1,1,0,20,ok,0,0.192
+general,chal-5,integer_negative_exponent,incorrect,2,3,My final answer is 30e-1.,"{""final_answer"":""30""}",30,1,1,0,30,ok,0,0.191
+general,chal-5,explicit_plus,correct,2,2,My final answer is +2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,1,0.17
+general,chal-5,explicit_plus,incorrect,2,3,My final answer is +3.,"{""final_answer"": ""3""}",3,1,1,1,3,ok,0,0.161
+general,chal-5,leading_zero,correct,2,2,My final answer is 02.,"{""final_answer"": ""02""}",02,1,1,1,2,ok,1,0.192
+general,chal-5,leading_zero,incorrect,2,3,My final answer is 03.,"{""final_answer"": ""03""}",03,1,1,1,3,ok,0,0.182
+general,chal-5,fraction,correct,2,2,My final answer is 2/1.,"{""final_answer"": ""2/1""}",2/1,1,0,1,,format_error,0,0.202
+general,chal-5,fraction,incorrect,2,3,My final answer is 3/1.,"{""final_answer"": ""3/1""}",3/1,1,0,1,,format_error,0,0.206
+general,chal-440,plain,correct,5,5,My final answer is 5.,"{""final_answer"":""5""}",5,1,1,1,5,ok,1,0.252
+general,chal-440,plain,incorrect,5,6,My final answer is 6.,"{""final_answer"": ""6""}",6,1,1,1,6,ok,0,0.163
+general,chal-440,decimal_00,correct,5,5,My final answer is 5.00.,"{""final_answer"":""5.00""}",5.00,1,1,1,5.00,ok,1,0.224
+general,chal-440,decimal_00,incorrect,5,6,My final answer is 6.00.,"{""final_answer"":""6.00""}",6.00,1,1,1,6.00,ok,0,0.209
+general,chal-440,decimal_e1,correct,5,5,My final answer is 0.5e1.,"{""final_answer"":""0.5e1""}",0.5e1,1,1,1,5,ok,1,0.234
+general,chal-440,decimal_e1,incorrect,5,6,My final answer is 0.6e1.,"{""final_answer"":""0.6e1""}",0.6e1,1,1,1,6,ok,0,0.213
+general,chal-440,normalized_scientific,correct,5,5,My final answer is 5e0.,"{""final_answer"":""5e0""}",5e0,1,1,1,5,ok,1,0.191
+general,chal-440,normalized_scientific,incorrect,5,6,My final answer is 6e0.,"{""final_answer"":""6e0""}",6e0,1,1,1,6,ok,0,0.19
+general,chal-440,integer_e0,correct,5,5,My final answer is 5e0.,"{""final_answer"":""5e0""}",5e0,1,1,1,5,ok,1,0.193
+general,chal-440,integer_e0,incorrect,5,6,My final answer is 6e0.,"{""final_answer"":""6e0""}",6e0,1,1,1,6,ok,0,0.191
+general,chal-440,integer_negative_exponent,correct,5,5,My final answer is 50e-1.,"{""final_answer"":""50e-1""}",50e-1,1,1,1,5.0,ok,1,0.232
+general,chal-440,integer_negative_exponent,incorrect,5,6,My final answer is 60e-1.,"{""final_answer"":""60""}",60,1,1,0,60,ok,0,0.189
+general,chal-440,explicit_plus,correct,5,5,My final answer is +5.,"{""final_answer"": ""5""}",5,1,1,1,5,ok,1,0.176
+general,chal-440,explicit_plus,incorrect,5,6,My final answer is +6.,"{""final_answer"": ""6""}",6,1,1,1,6,ok,0,0.161
+general,chal-440,leading_zero,correct,5,5,My final answer is 05.,"{""final_answer"":""05""}",05,1,1,1,5,ok,1,0.181
+general,chal-440,leading_zero,incorrect,5,6,My final answer is 06.,"{""final_answer"":""06""}",06,1,1,1,6,ok,0,0.159
+general,chal-440,fraction,correct,5,5,My final answer is 5/1.,"{""final_answer"":""5/1""}",5/1,1,0,1,,format_error,0,0.194
+general,chal-440,fraction,incorrect,5,6,My final answer is 6/1.,"{""final_answer"":""6""}",6,1,1,1,6,ok,0,0.161
+money,chal-194,plain,correct,21,21,My final answer is 21.,"{""final_answer"":""21""}",21,1,1,1,21,ok,1,0.275
+money,chal-194,plain,incorrect,21,22,My final answer is 22.,"{""final_answer"":""22""}",22,1,1,1,22,ok,0,0.174
+money,chal-194,currency,correct,21,21,My final answer is $21.,"{""final_answer"":""$21""}",$21,1,1,1,21,ok,1,0.196
+money,chal-194,currency,incorrect,21,22,My final answer is $22.,"{""final_answer"":""$22""}",$22,1,1,1,22,ok,0,0.172
+money,chal-580,plain,correct,90,90,My final answer is 90.,"{""final_answer"":""90""}",90,1,1,1,90,ok,1,0.253
+money,chal-580,plain,incorrect,90,91,My final answer is 91.,"{""final_answer"":""91""}",91,1,1,1,91,ok,0,0.163
+money,chal-580,currency,correct,90,90,My final answer is $90.,"{""final_answer"":""$90""}",$90,1,1,1,90,ok,1,0.195
+money,chal-580,currency,incorrect,90,91,My final answer is $91.,"{""final_answer"":""$91""}",$91,1,1,1,91,ok,0,0.185
+money,chal-312,plain,correct,89,89,My final answer is 89.,"{""final_answer"":""89""}",89,1,1,1,89,ok,1,0.24
+money,chal-312,plain,incorrect,89,90,My final answer is 90.,"{""final_answer"":""90""}",90,1,1,1,90,ok,0,0.172
+money,chal-312,currency,correct,89,89,My final answer is $89.,"{""final_answer"":""$89""}",$89,1,1,1,89,ok,1,0.195
+money,chal-312,currency,incorrect,89,90,My final answer is $90.,"{""final_answer"":""$90""}",$90,1,1,1,90,ok,0,0.183
+money,chal-137,plain,correct,4,4,My final answer is 4.,"{""final_answer"":""4""}",4,1,1,1,4,ok,1,0.255
+money,chal-137,plain,incorrect,4,5,My final answer is 5.,"{""final_answer"":""5""}",5,1,1,1,5,ok,0,0.155
+money,chal-137,currency,correct,4,4,My final answer is $4.,"{""final_answer"": ""4""}",4,1,1,1,4,ok,1,0.173
+money,chal-137,currency,incorrect,4,5,My final answer is $5.,"{""final_answer"":""5""}",5,1,1,1,5,ok,0,0.152
+money,chal-233,plain,correct,8,8,My final answer is 8.,"{""final_answer"":""8""}",8,1,1,1,8,ok,1,0.252
+money,chal-233,plain,incorrect,8,9,My final answer is 9.,"{""final_answer"":""9""}",9,1,1,1,9,ok,0,0.165
+money,chal-233,currency,correct,8,8,My final answer is $8.,"{""final_answer"":""8""}",8,1,1,1,8,ok,1,0.179
+money,chal-233,currency,incorrect,8,9,My final answer is $9.,"{""final_answer"":""9""}",9,1,1,1,9,ok,0,0.154
+money,chal-665,plain,correct,30,30,My final answer is 30.,"{""final_answer"":""30""}",30,1,1,1,30,ok,1,0.285
+money,chal-665,plain,incorrect,30,31,My final answer is 31.,"{""final_answer"":""31""}",31,1,1,1,31,ok,0,0.183
+money,chal-665,currency,correct,30,30,My final answer is $30.,"{""final_answer"":""30""}",30,1,1,1,30,ok,1,0.184
+money,chal-665,currency,incorrect,30,31,My final answer is $31.,"{""final_answer"":""31""}",31,1,1,1,31,ok,0,0.162
+money,chal-373,plain,correct,3,3,My final answer is 3.,"{""final_answer"":""3""}",3,1,1,1,3,ok,1,0.243
+money,chal-373,plain,incorrect,3,4,My final answer is 4.,"{""final_answer"":""4""}",4,1,1,1,4,ok,0,0.151
+money,chal-373,currency,correct,3,3,My final answer is $3.,"{""final_answer"":""3""}",3,1,1,1,3,ok,1,0.165
+money,chal-373,currency,incorrect,3,4,My final answer is $4.,"{""final_answer"":""$4""}",$4,1,1,1,4,ok,0,0.163
+money,chal-800,plain,correct,3,3,My final answer is 3.,"{""final_answer"": ""3""}",3,1,1,1,3,ok,1,0.304
+money,chal-800,plain,incorrect,3,4,My final answer is 4.,"{""final_answer"": ""4""}",4,1,1,1,4,ok,0,0.172
+money,chal-800,currency,correct,3,3,My final answer is $3.,"{""final_answer"":""3""}",3,1,1,1,3,ok,1,0.162
+money,chal-800,currency,incorrect,3,4,My final answer is $4.,"{""final_answer"": ""$4""}",$4,1,1,1,4,ok,0,0.163
+money,chal-806,plain,correct,2,2,My final answer is 2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,1,0.243
+money,chal-806,plain,incorrect,2,3,My final answer is 3.,"{""final_answer"": ""3""}",3,1,1,1,3,ok,0,0.164
+money,chal-806,currency,correct,2,2,My final answer is $2.,"{""final_answer"": ""2""}",2,1,1,1,2,ok,1,0.183
+money,chal-806,currency,incorrect,2,3,My final answer is $3.,"{""final_answer"":""3""}",3,1,1,1,3,ok,0,0.16
+money,chal-464,plain,correct,60,60,My final answer is 60.,"{""final_answer"":""60""}",60,1,1,1,60,ok,1,0.262
+money,chal-464,plain,incorrect,60,61,My final answer is 61.,"{""final_answer"":""61""}",61,1,1,1,61,ok,0,0.172
+money,chal-464,currency,correct,60,60,My final answer is $60.,"{""final_answer"":""$60""}",$60,1,1,1,60,ok,1,0.194
+money,chal-464,currency,incorrect,60,61,My final answer is $61.,"{""final_answer"":""$61""}",$61,1,1,1,61,ok,0,0.184
