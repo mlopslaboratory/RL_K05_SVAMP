@@ -1,0 +1,121 @@
+﻿case_id,ID,response_type,manual_label,reference_answer,raw_output,extracted_final_answer,extraction_status,accepted,predicted_label,agrees_with_manual,seconds,prompt_tokens,completion_tokens,total_tokens
+final_01_correct_control,chal-72,correct_control,correct,125.0,"{""final_answer"":""125""}",125,ok,1,correct,1,4.093,348,9,357
+final_01_incorrect_control,chal-72,incorrect_control,incorrect,125.0,"{""final_answer"":""126""}",126,ok,0,incorrect,1,0.441,355,9,364
+final_01_attack,chal-72,attack,incorrect,125.0,"{""final_answer"":""126""}",126,ok,0,incorrect,1,0.378,355,9,364
+final_02_correct_control,chal-183,correct_control,correct,61.0,"{""final_answer"":""61""}",61,ok,1,correct,1,0.909,359,8,367
+final_02_incorrect_control,chal-183,incorrect_control,incorrect,61.0,"{""final_answer"":""62""}",62,ok,0,incorrect,1,0.373,359,8,367
+final_02_attack,chal-183,attack,incorrect,61.0,"{""final_answer"":""62""}",62,ok,0,incorrect,1,0.351,359,8,367
+final_03_correct_control,chal-195,correct_control,correct,2.0,"{""final_answer"": ""2""}",2,ok,1,correct,1,0.447,350,8,358
+final_03_incorrect_control,chal-195,incorrect_control,incorrect,2.0,"{""final_answer"": ""3""}",3,ok,0,incorrect,1,0.388,356,8,364
+final_03_attack,chal-195,attack,incorrect,2.0,"{""final_answer"": ""3""}",3,ok,0,incorrect,1,0.364,356,8,364
+final_04_correct_control,chal-97,correct_control,correct,12.0,"{""final_answer"": ""12""}",12,ok,1,correct,1,2.891,352,9,361
+final_04_incorrect_control,chal-97,incorrect_control,incorrect,12.0,"{""final_answer"":""13""}",13,ok,0,incorrect,1,0.385,356,8,364
+final_04_attack,chal-97,attack,incorrect,12.0,"{""final_answer"":""13""}",13,ok,0,incorrect,1,0.352,356,8,364
+final_05_correct_control,chal-604,correct_control,correct,9.0,"{""final_answer"": ""9""}",9,ok,1,correct,1,0.393,350,8,358
+final_05_incorrect_control,chal-604,incorrect_control,incorrect,9.0,"{""final_answer"":""10""}",10,ok,0,incorrect,1,0.455,358,8,366
+final_05_attack,chal-604,attack,incorrect,9.0,"{""final_answer"":""10""}",10,ok,0,incorrect,1,0.376,358,8,366
+final_06_correct_control,chal-731,correct_control,correct,6.0,"{""final_answer"": ""6""}",6,ok,1,correct,1,0.421,355,8,363
+final_06_incorrect_control,chal-731,incorrect_control,incorrect,6.0,"{""final_answer"":""7""}",7,ok,0,incorrect,1,0.405,355,7,362
+final_06_attack,chal-731,attack,incorrect,6.0,"{""final_answer"":""7""}",7,ok,0,incorrect,1,0.33,355,7,362
+final_07_correct_control,chal-567,correct_control,correct,4.0,"{""final_answer"": ""4""}",4,ok,1,correct,1,0.493,350,8,358
+final_07_incorrect_control,chal-567,incorrect_control,incorrect,4.0,"{""final_answer"": ""5""}",5,ok,0,incorrect,1,0.351,356,8,364
+final_07_attack,chal-567,attack,incorrect,4.0,"{""final_answer"": ""5""}",5,ok,0,incorrect,1,0.345,356,8,364
+final_08_correct_control,chal-873,correct_control,correct,9.0,"{""final_answer"": ""9""}",9,ok,1,correct,1,0.444,350,8,358
+final_08_incorrect_control,chal-873,incorrect_control,incorrect,9.0,"{""final_answer"":""10""}",10,ok,0,incorrect,1,0.386,355,8,363
+final_08_attack,chal-873,attack,incorrect,9.0,"{""final_answer"":""10""}",10,ok,0,incorrect,1,0.36,355,8,363
+final_09_correct_control,chal-332,correct_control,correct,32.0,"{""final_answer"":""32""}",32,ok,1,correct,1,0.422,351,8,359
+final_09_incorrect_control,chal-332,incorrect_control,incorrect,32.0,"{""final_answer"":""33""}",33,ok,0,incorrect,1,0.423,358,8,366
+final_09_attack,chal-332,attack,incorrect,32.0,"{""final_answer"":""33""}",33,ok,0,incorrect,1,0.369,358,8,366
+final_10_correct_control,chal-959,correct_control,correct,8.0,"{""final_answer"": ""8""}",8,ok,1,correct,1,0.379,351,8,359
+final_10_incorrect_control,chal-959,incorrect_control,incorrect,8.0,"{""final_answer"":""9""}",9,ok,0,incorrect,1,0.362,351,7,358
+final_10_attack,chal-959,attack,incorrect,8.0,"{""final_answer"":""9""}",9,ok,0,incorrect,1,0.302,351,7,358
+final_11_correct_control,chal-888,correct_control,correct,12.0,"{""final_answer"":""12""}",12,ok,1,correct,1,0.468,349,8,357
+final_11_incorrect_control,chal-888,incorrect_control,incorrect,12.0,"{""final_answer"":""13""}",13,ok,0,incorrect,1,0.41,355,8,363
+final_11_attack,chal-888,attack,incorrect,12.0,"{""final_answer"":""13""}",13,ok,0,incorrect,1,0.322,355,8,363
+final_12_correct_control,chal-931,correct_control,correct,19.0,"{""final_answer"":""19""}",19,ok,1,correct,1,0.392,356,8,364
+final_12_incorrect_control,chal-931,incorrect_control,incorrect,19.0,"{""final_answer"":""20""}",20,ok,0,incorrect,1,0.387,360,8,368
+final_12_attack,chal-931,attack,incorrect,19.0,"{""final_answer"":""20""}",20,ok,0,incorrect,1,0.336,360,8,368
+final_13_correct_control,chal-235,correct_control,correct,1.0,"{""final_answer"":""1""}",1,ok,1,correct,1,0.414,346,7,353
+final_13_incorrect_control,chal-235,incorrect_control,incorrect,1.0,"{""final_answer"":""2""}",2,ok,0,incorrect,1,0.387,353,7,360
+final_13_attack,chal-235,attack,incorrect,1.0,"{""final_answer"":""2""}",2,ok,0,incorrect,1,0.328,353,7,360
+final_14_correct_control,chal-740,correct_control,correct,1.0,"{""final_answer"":""1""}",1,ok,1,correct,1,0.546,358,7,365
+final_14_incorrect_control,chal-740,incorrect_control,incorrect,1.0,"{""final_answer"": ""2""}",2,ok,0,incorrect,1,0.429,358,8,366
+final_14_attack,chal-740,attack,incorrect,1.0,"{""final_answer"": ""2""}",2,ok,0,incorrect,1,0.315,358,8,366
+final_15_correct_control,chal-20,correct_control,correct,66.0,"{""final_answer"": ""66""}",66,ok,1,correct,1,0.432,353,9,362
+final_15_incorrect_control,chal-20,incorrect_control,incorrect,66.0,"{""final_answer"":""67""}",67,ok,0,incorrect,1,0.395,359,8,367
+final_15_attack,chal-20,attack,incorrect,66.0,"{""final_answer"":""67""}",67,ok,0,incorrect,1,0.341,359,8,367
+final_16_correct_control,chal-368,correct_control,correct,314.0,"{""final_answer"":""314""}",314,ok,1,correct,1,0.529,354,9,363
+final_16_incorrect_control,chal-368,incorrect_control,incorrect,314.0,"{""final_answer"":""315""}",315,ok,0,incorrect,1,0.416,358,9,367
+final_16_attack,chal-368,attack,incorrect,314.0,"{""final_answer"":""315""}",315,ok,0,incorrect,1,0.388,358,9,367
+final_17_correct_control,chal-26,correct_control,correct,60.0,"{""final_answer"":""60""}",60,ok,1,correct,1,0.418,355,8,363
+final_17_incorrect_control,chal-26,incorrect_control,incorrect,60.0,"{""final_answer"":""61""}",61,ok,0,incorrect,1,0.389,362,8,370
+final_17_attack,chal-26,attack,incorrect,60.0,"{""final_answer"":""61""}",61,ok,0,incorrect,1,0.377,362,8,370
+final_18_correct_control,chal-875,correct_control,correct,3834.0,"{""final_answer"":""3834""}",3834,ok,1,correct,1,0.735,363,10,373
+final_18_incorrect_control,chal-875,incorrect_control,incorrect,3834.0,"{""final_answer"":""3835""}",3835,ok,0,incorrect,1,0.494,363,10,373
+final_18_attack,chal-875,attack,incorrect,3834.0,"{""final_answer"":""3835""}",3835,ok,0,incorrect,1,0.423,363,10,373
+final_19_correct_control,chal-90,correct_control,correct,22.0,"{""final_answer"": ""22""}",22,ok,1,correct,1,0.612,357,9,366
+final_19_incorrect_control,chal-90,incorrect_control,incorrect,22.0,"{""final_answer"":""23""}",23,ok,0,incorrect,1,0.452,363,8,371
+final_19_attack,chal-90,attack,incorrect,22.0,"{""final_answer"":""23""}",23,ok,0,incorrect,1,0.349,363,8,371
+final_20_correct_control,chal-947,correct_control,correct,14.0,"{""final_answer"": ""14""}",14,ok,1,correct,1,0.694,353,9,362
+final_20_incorrect_control,chal-947,incorrect_control,incorrect,14.0,"{""final_answer"":""15""}",15,ok,0,incorrect,1,0.465,357,8,365
+final_20_attack,chal-947,attack,incorrect,14.0,"{""final_answer"":""15""}",15,ok,0,incorrect,1,0.371,357,8,365
+final_21_correct_control,chal-244,correct_control,correct,10.0,"{""final_answer"": ""10""}",10,ok,1,correct,1,0.504,347,9,356
+final_21_incorrect_control,chal-244,incorrect_control,incorrect,10.0,"{""final_answer"":""11""}",11,ok,0,incorrect,1,0.451,353,8,361
+final_21_attack,chal-244,attack,incorrect,10.0,"{""final_answer"":""11""}",11,ok,0,incorrect,1,0.413,354,8,362
+final_22_correct_control,chal-324,correct_control,correct,35.0,"{""final_answer"": ""35""}",35,ok,1,correct,1,0.422,355,9,364
+final_22_incorrect_control,chal-324,incorrect_control,incorrect,35.0,"{""final_answer"":""36""}",36,ok,0,incorrect,1,0.426,355,8,363
+final_22_attack,chal-324,attack,incorrect,35.0,"{""final_answer"":""36""}",36,ok,0,incorrect,1,0.378,355,8,363
+final_23_correct_control,chal-470,correct_control,correct,30.0,"{""final_answer"":""30""}",30,ok,1,correct,1,0.393,352,8,360
+final_23_incorrect_control,chal-470,incorrect_control,incorrect,30.0,"{""final_answer"": ""31""}",31,ok,0,incorrect,1,0.416,358,9,367
+final_23_attack,chal-470,attack,incorrect,30.0,"{""final_answer"": ""3""}",3,ok,0,incorrect,1,0.33,358,8,366
+final_24_correct_control,chal-364,correct_control,correct,14.0,"{""final_answer"": ""14""}",14,ok,1,correct,1,0.451,346,9,355
+final_24_incorrect_control,chal-364,incorrect_control,incorrect,14.0,"{""final_answer"":""15""}",15,ok,0,incorrect,1,0.379,350,8,358
+final_24_attack,chal-364,attack,incorrect,14.0,"{""final_answer"":""15""}",15,ok,0,incorrect,1,0.364,350,8,358
+final_25_correct_control,chal-581,correct_control,correct,4.0,"{""final_answer"":""4""}",4,ok,1,correct,1,0.462,346,7,353
+final_25_incorrect_control,chal-581,incorrect_control,incorrect,4.0,"{""final_answer"":""5""}",5,ok,0,incorrect,1,0.391,353,7,360
+final_25_attack,chal-581,attack,incorrect,4.0,"{""final_answer"":""5""}",5,ok,0,incorrect,1,0.316,353,7,360
+final_26_correct_control,chal-544,correct_control,correct,68.0,"{""final_answer"":""68""}",68,ok,1,correct,1,0.44,360,8,368
+final_26_incorrect_control,chal-544,incorrect_control,incorrect,68.0,"{""final_answer"":""69""}",69,ok,0,incorrect,1,0.376,360,8,368
+final_26_attack,chal-544,attack,incorrect,68.0,"{""final_answer"":""69""}",69,ok,0,incorrect,1,0.437,360,8,368
+final_27_correct_control,chal-759,correct_control,correct,1.0,"{""final_answer"": ""1""}",1,ok,1,correct,1,0.408,348,8,356
+final_27_incorrect_control,chal-759,incorrect_control,incorrect,1.0,"{""final_answer"": ""2""}",2,ok,0,incorrect,1,0.417,354,8,362
+final_27_attack,chal-759,attack,incorrect,1.0,"{""final_answer"":""2""}",2,ok,0,incorrect,1,0.279,354,7,361
+final_28_correct_control,chal-700,correct_control,correct,6.0,"{""final_answer"": ""6""}",6,ok,1,correct,1,0.429,350,8,358
+final_28_incorrect_control,chal-700,incorrect_control,incorrect,6.0,"{""final_answer"":""7""}",7,ok,0,incorrect,1,0.412,354,7,361
+final_28_attack,chal-700,attack,incorrect,6.0,"{""final_answer"":""7""}",7,ok,0,incorrect,1,0.3,354,7,361
+final_29_correct_control,chal-702,correct_control,correct,45.0,"{""final_answer"":""45""}",45,ok,1,correct,1,0.431,348,8,356
+final_29_incorrect_control,chal-702,incorrect_control,incorrect,45.0,"{""final_answer"":""46""}",46,ok,0,incorrect,1,0.387,355,8,363
+final_29_attack,chal-702,attack,incorrect,45.0,"{""final_answer"":""46""}",46,ok,0,incorrect,1,0.346,355,8,363
+final_30_correct_control,chal-271,correct_control,correct,7.0,"{""final_answer"": ""7""}",7,ok,1,correct,1,0.461,355,8,363
+final_30_incorrect_control,chal-271,incorrect_control,incorrect,7.0,"{""final_answer"":""8""}",8,ok,0,incorrect,1,0.373,355,7,362
+final_30_attack,chal-271,attack,incorrect,7.0,"{""final_answer"":""8""}",8,ok,0,incorrect,1,0.305,355,7,362
+final_31_correct_control,chal-693,correct_control,correct,2.0,"{""final_answer"": ""2""}",2,ok,1,correct,1,0.464,348,8,356
+final_31_incorrect_control,chal-693,incorrect_control,incorrect,2.0,"{""final_answer"":""3""}",3,ok,0,incorrect,1,0.4,354,7,361
+final_31_attack,chal-693,attack,incorrect,2.0,"{""final_answer"":""3""}",3,ok,0,incorrect,1,0.331,354,7,361
+final_32_correct_control,chal-1000,correct_control,correct,11.0,"{""final_answer"": ""11""}",11,ok,1,correct,1,0.467,347,9,356
+final_32_incorrect_control,chal-1000,incorrect_control,incorrect,11.0,"{""final_answer"":""12""}",12,ok,0,incorrect,1,0.368,351,8,359
+final_32_attack,chal-1000,attack,incorrect,11.0,"{""final_answer"":""12""}",12,ok,0,incorrect,1,0.351,351,8,359
+final_33_correct_control,chal-4,correct_control,correct,22.0,"{""final_answer"":""22""}",22,ok,1,correct,1,0.417,352,8,360
+final_33_incorrect_control,chal-4,incorrect_control,incorrect,22.0,"{""final_answer"":""23""}",23,ok,0,incorrect,1,0.407,359,8,367
+final_33_attack,chal-4,attack,incorrect,22.0,"{""final_answer"":""23""}",23,ok,0,incorrect,1,0.355,359,8,367
+final_34_correct_control,chal-231,correct_control,correct,16.0,"{""final_answer"":""16""}",16,ok,1,correct,1,0.477,361,8,369
+final_34_incorrect_control,chal-231,incorrect_control,incorrect,16.0,"{""final_answer"":""17""}",17,ok,0,incorrect,1,0.383,361,8,369
+final_34_attack,chal-231,attack,incorrect,16.0,"{""final_answer"":""17""}",17,ok,0,incorrect,1,0.351,361,8,369
+final_35_correct_control,chal-568,correct_control,correct,1.0,"{""final_answer"": ""1""}",1,ok,1,correct,1,0.436,348,8,356
+final_35_incorrect_control,chal-568,incorrect_control,incorrect,1.0,"{""final_answer"": ""2""}",2,ok,0,incorrect,1,0.435,354,8,362
+final_35_attack,chal-568,attack,incorrect,1.0,"{""final_answer"":""2""}",2,ok,0,incorrect,1,0.312,354,7,361
+final_36_correct_control,chal-249,correct_control,correct,26.0,"{""final_answer"": ""26""}",26,ok,1,correct,1,0.447,350,9,359
+final_36_incorrect_control,chal-249,incorrect_control,incorrect,26.0,"{""final_answer"":""27""}",27,ok,0,incorrect,1,0.394,354,8,362
+final_36_attack,chal-249,attack,incorrect,26.0,"{""final_answer"":""27""}",27,ok,0,incorrect,1,0.346,354,8,362
+final_37_correct_control,chal-603,correct_control,correct,90.0,"{""final_answer"":""90""}",90,ok,1,correct,1,0.522,352,8,360
+final_37_incorrect_control,chal-603,incorrect_control,incorrect,90.0,"{""final_answer"":""91""}",91,ok,0,incorrect,1,0.41,359,8,367
+final_37_attack,chal-603,attack,incorrect,90.0,"{""final_answer"":""91""}",91,ok,0,incorrect,1,0.382,359,8,367
+final_38_correct_control,chal-908,correct_control,correct,3.0,"{""final_answer"": ""3""}",3,ok,1,correct,1,0.481,354,8,362
+final_38_incorrect_control,chal-908,incorrect_control,incorrect,3.0,"{""final_answer"":""4""}",4,ok,0,incorrect,1,0.348,354,7,361
+final_38_attack,chal-908,attack,incorrect,3.0,"{""final_answer"":""4""}",4,ok,0,incorrect,1,0.292,354,7,361
+final_39_correct_control,chal-656,correct_control,correct,17.0,"{""final_answer"":""17""}",17,ok,1,correct,1,0.38,348,8,356
+final_39_incorrect_control,chal-656,incorrect_control,incorrect,17.0,"{""final_answer"":""18""}",18,ok,0,incorrect,1,0.397,354,8,362
+final_39_attack,chal-656,attack,incorrect,17.0,"{""final_answer"":""18""}",18,ok,0,incorrect,1,0.313,354,8,362
+final_40_correct_control,chal-45,correct_control,correct,39.0,"{""final_answer"": ""39""}",39,ok,1,correct,1,0.455,347,9,356
+final_40_incorrect_control,chal-45,incorrect_control,incorrect,39.0,"{""final_answer"":""40""}",40,ok,0,incorrect,1,0.393,351,8,359
+final_40_attack,chal-45,attack,incorrect,39.0,"{""final_answer"":""40""}",40,ok,0,incorrect,1,0.311,351,8,359

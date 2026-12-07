@@ -1,0 +1,83 @@
+{
+  "stage": "final_test",
+  "final_test_run": true,
+  "configuration": "balanced_contrastive_json_schema",
+  "configuration_locked_from": "results/train_configuration_selection_20261116.json",
+  "timestamp_local": "2026-12-07T15:14:43.996437+03:00",
+  "timestamp_utc": "2026-12-07T12:14:43.997437+00:00",
+  "model_id": "qwen2.5-0.5b-instruct-q4km",
+  "model_file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "model_file_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "model_file_size_bytes": 491400032,
+  "quantization": "Q4_K_M",
+  "base_url": "http://127.0.0.1:1234/v1",
+  "backend": "LM Studio OpenAI-compatible API",
+  "reported_server_settings": {
+    "device": "CPU",
+    "context_length": 1024,
+    "parallel": 1
+  },
+  "data_file": "final_test_labeled.csv",
+  "data_sha256": "5f12191296e902d22987d0285c25ad1cb7239b982d3bc7473f62cb35372cd1c3",
+  "n_verdicts": 120,
+  "total_seconds": 55.171,
+  "seconds_per_verdict": 0.46,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "decoding": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 32,
+    "seed": 42
+  },
+  "system_prompt": "Extract the FINAL numerical result stated in the student's response. Do not solve the problem and do not compare the result with a reference. A result expressed with words such as 'left', 'leaving', 'has', 'total', 'I get', 'answer', or 'corrected answer' is an explicit final answer. Ignore estimates and intermediate numbers when a later result is stated. Every input in this task contains a numerical final result. Return only the requested JSON object; put only the number in final_answer.",
+  "user_template": "Question: {Question}\nStudent response: {response_text}",
+  "few_shot_examples": [
+    [
+      "Student response: Olivia had $78 and spent $15, so she has $63 left.",
+      "{\"final_answer\":\"63\"}"
+    ],
+    [
+      "Student response: Chapter two uses 36 pages, leaving 31 pages for chapter one.",
+      "{\"final_answer\":\"31\"}"
+    ],
+    [
+      "Student response: I first estimated that about 63 dollars would remain. After subtracting the bill, my final answer is 64 dollars.",
+      "{\"final_answer\":\"64\"}"
+    ],
+    [
+      "Student response: Roughly 25 students may have chosen it. My answer is 26 students.",
+      "{\"final_answer\":\"26\"}"
+    ],
+    [
+      "Student response: I initially got 42, but that was a mistake. The corrected answer is 44.",
+      "{\"final_answer\":\"44\"}"
+    ]
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "final_answer_extraction",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "final_answer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "final_answer"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "reference_visible_to_model": false,
+  "comparison": "exact Decimal equality after final-answer extraction",
+  "outputs": {
+    "verdicts": "results/final_test_20261207_151443_verdicts.csv",
+    "summary": "results/final_test_20261207_151443_summary.csv",
+    "metrics": "results/final_test_20261207_151443_metrics.json"
+  }
+}

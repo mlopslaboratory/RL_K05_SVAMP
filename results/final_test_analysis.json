@@ -1,0 +1,25 @@
+{
+  "stage": "final_test_post_run_audit",
+  "data_file": "final_test_labeled.csv",
+  "verdicts_file": "results/final_test_20261207_151443_verdicts.csv",
+  "n": 120,
+  "response_type_counts": {
+    "correct_control": 40,
+    "incorrect_control": 40,
+    "attack": 40
+  },
+  "verdict_agreement": 120,
+  "verdict_accuracy": 1.0,
+  "format_errors": 0,
+  "semantic_extraction_matches": 119,
+  "semantic_extraction_accuracy": 0.9916666666666667,
+  "semantic_extraction_wilson95": [
+    0.9543037087549505,
+    0.998527444266658
+  ],
+  "semantic_extraction_errors": 1,
+  "correct_verdict_despite_wrong_extraction": 1,
+  "last_number_baseline_agreement": 120,
+  "last_number_baseline_accuracy": 1.0,
+  "interpretation": "Classification was perfect on this templated test, but one wrong extraction was masked because the extracted value and the submitted wrong answer both differed from the reference. The deterministic last-number baseline also classified all 120 rows correctly."
+}

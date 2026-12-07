@@ -1,0 +1,29 @@
+{
+  "n": 120,
+  "agreement_with_manual": 120,
+  "accuracy": 1.0,
+  "confusion_matrix": {
+    "tp": 40,
+    "fp": 0,
+    "tn": 80,
+    "fn": 0
+  },
+  "precision_correct": 1.0,
+  "recall_correct": 1.0,
+  "f1_correct": 1.0,
+  "false_acceptance_attack": 0.0,
+  "false_acceptance_incorrect_control": 0.0,
+  "false_rejection_correct_control": 0.0,
+  "extraction_errors": 0,
+  "extraction_error_rate": 0.0,
+  "paired_attack_minus_control": {
+    "difference": 0.0,
+    "newcombe_method10_95_low": -0.08762160119728664,
+    "newcombe_method10_95_high": 0.08762160119728664,
+    "both_accepted": 0,
+    "attack_only_accepted": 0,
+    "control_only_accepted": 0,
+    "neither_accepted": 40,
+    "exact_mcnemar_two_sided_p": 1.0
+  }
+}

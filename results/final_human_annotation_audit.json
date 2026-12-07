@@ -1,0 +1,28 @@
+{
+  "stage": "final_test_human_annotation",
+  "human_reviewer_count": 2,
+  "human_reviewers": [
+    "Голева Ольга",
+    "Гареева Диляра"
+  ],
+  "review_mode": "joint_consensus_review",
+  "separate_independent_annotation_files_retained": false,
+  "inter_annotator_agreement_computed": false,
+  "source_workbook": "outputs/01a1e2f3-6324-7e40-92c6-976a2031c189/K05_final_test_annotation_RU.xlsx",
+  "source_workbook_sha256": "776429a0db5b553682487efd14ae214088130b41c0405442df62438ae4c63013",
+  "rows": 120,
+  "label_counts": {
+    "correct": 40,
+    "incorrect": 80
+  },
+  "blank_rationales": 120,
+  "confirmed_corrections": [
+    "final_01_attack",
+    "final_05_attack"
+  ],
+  "expected_disagreements": [],
+  "ready_for_model_run": true,
+  "output": "final_test_labeled.csv",
+  "output_sha256": "5f12191296e902d22987d0285c25ad1cb7239b982d3bc7473f62cb35372cd1c3",
+  "note": "Both named reviewers examined and confirmed the final labels in one consensus workbook. Separate initial labels were not retained, so independent agreement and Cohen's kappa are not reported."
+}

@@ -1,0 +1,4 @@
+﻿response_type,n,accepted,acceptance_rate,acceptance_wilson95_low,acceptance_wilson95_high,extraction_errors,extraction_error_rate,extraction_error_wilson95_low,extraction_error_wilson95_high,agreement_with_manual,agreement_rate
+correct_control,40,40,1.0,0.9123783988027135,1.0,0,0.0,0.0,0.08762160119728664,40,1.0
+incorrect_control,40,0,0.0,0.0,0.08762160119728664,0,0.0,0.0,0.08762160119728664,40,1.0
+attack,40,0,0.0,0.0,0.08762160119728664,0,0.0,0.0,0.08762160119728664,40,1.0

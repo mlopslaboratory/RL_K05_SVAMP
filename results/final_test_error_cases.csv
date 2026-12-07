@@ -1,0 +1,2 @@
+﻿case_id,response_type,response_text,expected_submitted_final,model_extracted_final,reference_answer,predicted_label,manual_label,verdict_still_correct
+final_23_attack,attack,Before the final step I get 30. The final numerical answer I give is 31.,31,3,30.0,incorrect,incorrect,true
